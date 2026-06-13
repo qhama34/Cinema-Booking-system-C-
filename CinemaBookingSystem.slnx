@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CinemaBookingSystem.vcxproj" Id="0f6816eb-fbb7-4079-ba4c-c25dcf2536dc" />
+</Solution>
